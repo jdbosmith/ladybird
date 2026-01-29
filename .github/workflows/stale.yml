@@ -2,7 +2,7 @@ name: 'Close stale PRs'
 on:
   # Run daily at 01:30.
   schedule:
-    - cron: '30 1 * * *'
+  #  - cron: '30 1 * * *'
 
   # Allows you to run this workflow manually from the Actions tab on GitHub.
   workflow_dispatch:
